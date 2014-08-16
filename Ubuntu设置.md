@@ -1,8 +1,15 @@
 在装完Ubuntu之后要做的一些针对个人喜好的定制工作
+>**[Forbidden]** CCSM
+
 ##安装基本软件
 * sogou输入法
 * Flash（可以在软件中心安装，或者自己去官网下载安装）
-* wps
+* WPS
+* Chrome
+
+##
+* git
+* aptitude
 
 ##安装开发软件
 * Java（去Oracle官网下载官方版本，不去使用openJdk）
@@ -13,7 +20,10 @@
   * workbench（图形化管理界面）
 
 ##配置Vim
-可以直接使用
+可以直接使用ma6174
+```bash
+wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh && bash ma6174_vim_setup.sh
+```
 ##展示右上角
     gsettings set com.canonical.indicator.session show-real-name-on-panel true
 把**true**改成**false**可关闭。
