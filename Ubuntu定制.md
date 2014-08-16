@@ -19,11 +19,7 @@
   * client
   * workbench（图形化管理界面）
 
-##配置Vim
-可以直接使用ma6174
-```bash
-wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh && bash ma6174_vim_setup.sh
-```
+
 ****************************************************
 ##移除Dash中Amazon的搜索结果
     sudo apt-get autoremove unity-scope-home
@@ -31,6 +27,11 @@ wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh &&
     sudo apt-get remove unity-webapps-common
 很明显这将卸载所有的webapp。所幸刚装机的时候只有这一款webapp。以后你还可能会自己添加**Youtube**,**Facebook**的webapp。
 ****************************************************
+##配置Vim
+可以直接使用ma6174
+```bash
+wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh && bash ma6174_vim_setup.sh
+```
 ##安装天气指示器
      sudo add-apt-repository -y ppa:atareao/atareao && sudo apt-get update && sudo apt-get install -y my-weather-indicator
 ##展示右上角
@@ -40,3 +41,5 @@ wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh &&
 ##设置传统滚动条
     gsettings set com.canonical.desktop.interface scrollbar-mode normal
 ![](http://main.makeuseoflimited.netdna-cdn.com/wp-content/uploads/2014/04/ubuntutweaks_scroll_overlay2.jpg?15f1a2)
+##安全隐私
+###依次进入**系统设置**->**安全隐私**。勾掉 *视频*。
