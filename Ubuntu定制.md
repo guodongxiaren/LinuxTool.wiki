@@ -3,17 +3,22 @@
 
 安装
 ====
-##安装基本软件
+##基本软件
 * sogou输入法
 * Flash（可以在软件中心安装，或者自己去官网下载安装）
 * WPS
 * Chrome浏览器
 
-##安装命令行工具
+####安装Ubuntu-Tweak
+    sudo  apt-get  install  unity-tweak-tool
+###安装天气指示器
+     sudo add-apt-repository -y ppa:atareao/atareao && sudo apt-get update && sudo apt-get install -y my-weather-indicator
+
+##命令行工具
 * git
 * aptitude（软件包管理器，能自动解决依赖）
 
-##安装开发软件
+##开发软件
 * Java（去Oracle官网下载官方版本，不去使用openJdk）
 * Qt
 * MySQL（去MySQL官网下载社区版，并参照指南安装）
@@ -37,8 +42,9 @@
 ```bash
 wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh && bash ma6174_vim_setup.sh
 ```
-##安装天气指示器
-     sudo add-apt-repository -y ppa:atareao/atareao && sudo apt-get update && sudo apt-get install -y my-weather-indicator
+##电源选项
+设置为**当充电/使用时显示**
+
 ##展示右上角
     gsettings set com.canonical.indicator.session show-real-name-on-panel true
 把**true**改成**false**可关闭。
