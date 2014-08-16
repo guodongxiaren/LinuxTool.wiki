@@ -1,6 +1,8 @@
 在装完Ubuntu之后要做的一些针对个人喜好的定制工作
 >**[Forbidden]** CCSM
 
+安装
+====
 ##安装基本软件
 * sogou输入法
 * Flash（可以在软件中心安装，或者自己去官网下载安装）
@@ -19,14 +21,17 @@
   * client
   * workbench（图形化管理界面）
 
-
 ****************************************************
+卸载
+=====
 ##移除Dash中Amazon的搜索结果
     sudo apt-get autoremove unity-scope-home
 ##卸载自带的Amazon的webapp
     sudo apt-get remove unity-webapps-common
 很明显这将卸载所有的webapp。所幸刚装机的时候只有这一款webapp。以后你还可能会自己添加**Youtube**,**Facebook**的webapp。
 ****************************************************
+配置
+======
 ##配置Vim
 可以直接使用ma6174
 ```bash
