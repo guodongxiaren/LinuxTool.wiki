@@ -26,6 +26,10 @@ wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh &&
 ```
 ****************************************************
 ##移除Dash中Amazon的搜索结果
+    sudo apt-get autoremove unity-scope-home
+##卸载自带的Amazon的webapp
+    sudo apt-get remove unity-webapps-common
+很明显这将卸载所有的webapp。所幸刚装机的时候只有这一款webapp。以后你还可能会自己添加**Youtube**,**Facebook**的webapp。
 ****************************************************
 ##安装天气指示器
      sudo add-apt-repository -y ppa:atareao/atareao && sudo apt-get update && sudo apt-get install -y my-weather-indicator
