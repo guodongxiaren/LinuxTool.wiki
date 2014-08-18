@@ -54,3 +54,16 @@ wget https://raw.github.com/ma6174/vim/master/setup.sh -O ma6174_vim_setup.sh &&
 ![](http://main.makeuseoflimited.netdna-cdn.com/wp-content/uploads/2014/04/ubuntutweaks_scroll_overlay2.jpg?15f1a2)
 ##安全隐私
 ###依次进入**系统设置**->**安全隐私**。勾掉 *视频*。
+##设置tty英文环境
+由于tty默认和X-Window是同样的语言环境--中文。但是tty显示中文都是小方块，一些错误的提示信息也成了小方块。
+这就还不如改成英文环境。在用户目录下的**.bashrc**文件后追加几行。
+```bash
+if [ -z "$DISPLAY" ]; then
+    export LANG=en_US.UTF-8
+    export LANGUAGE=en_US
+fi
+```
+当然了，如果用ls查看文件名，中文文件还是小方块，这是不会变的。
+我们一般只有在系统出错，打不开X-Window的时候会进入tty。
+此时执行一些修复的命令，提示信息是小方块很碍事，而我们要修改的配置文件也都是全英文的。
+中文文件一般是用户自己的一些文档而已。
