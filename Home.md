@@ -1,5 +1,7 @@
 命令杂项
 =======
+###killall gnome-session
+用于注销gnome/unity图形化界面，回到登录界面。
 ###locate
 在系统数据库索引中搜索文件位置。
 >注意，该数据库在系统登录时自动建立，此后如果文件发生变动，需要手动`sudo updatedb`来更新索引。
