@@ -26,6 +26,9 @@
   * client
   * workbench（图形化管理界面）
 
+Oracle官方java的命令行安装方法：
+
+    sudo add-apt-repository -y ppa:webupd8team/java && sudo apt-get update && sudo apt-get install oracle-java8-installer
 ****************************************************
 卸载
 =====
