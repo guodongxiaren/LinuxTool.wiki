@@ -37,6 +37,11 @@ Oracle官方java的命令行安装方法：
 ##卸载自带的Amazon的webapp
     sudo apt-get remove unity-webapps-common
 很明显这将卸载所有的webapp。所幸刚装机的时候只有这一款webapp。以后你还可能会自己添加**Youtube**,**Facebook**的webapp。
+##删除登陆屏幕白点
+    sudo xhost +SI:localuser:lightdm
+sudo su lightdm -s /bin/bash
+gsettings set com.canonical.unity-greeter draw-grid false
+
 ****************************************************
 配置
 ======
