@@ -32,8 +32,10 @@ Oracle官方java的命令行安装方法：
 ****************************************************
 卸载
 =====
-##移除Dash中Amazon的搜索结果
+>##移除Dash中Amazon的搜索结果
     sudo apt-get autoremove unity-scope-home
+突然这条命令产生了副作用，会删掉ubuntu-desktop导致菜单栏，侧边栏消失。
+
 ##卸载自带的Amazon的webapp
     sudo apt-get remove unity-webapps-common
 很明显这将卸载所有的webapp。所幸刚装机的时候只有这一款webapp。以后你还可能会自己添加**Youtube**,**Facebook**的webapp。
