@@ -13,7 +13,8 @@
     sudo  apt-get  install  unity-tweak-tool
 ###安装天气指示器
      sudo add-apt-repository -y ppa:atareao/atareao && sudo apt-get update && sudo apt-get install -y my-weather-indicator
-
+###安装系统负载指示器
+    sudo apt-get install indicator-multiload
 ##命令行工具
 * git
 * aptitude（软件包管理器，能自动解决依赖）
