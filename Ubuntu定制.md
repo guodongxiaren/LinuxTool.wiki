@@ -15,6 +15,10 @@
      sudo add-apt-repository -y ppa:atareao/atareao && sudo apt-get update && sudo apt-get install -y my-weather-indicator
 ###安装系统负载指示器
     sudo apt-get install indicator-multiload
+###安装大小写指示器
+    sudo add-apt-repository ppa:tsbarnes/indicator-keylock
+    sudo apt-get update
+    sudo apt-get install indicator-keylock
 ##命令行工具
 * git
 * aptitude（软件包管理器，能自动解决依赖）
