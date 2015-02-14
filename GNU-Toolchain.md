@@ -1,0 +1,30 @@
+GNU工具链
+##组成
+- make
+- gcc
+- gdb
+- Autotools
+  - autoscan
+  - autoheader
+  - aclocal
+  - autoconf
+- Binutils
+  - ld
+  - as
+  - addr2line 
+  - ar 
+  - c++filt
+  - dlltool 
+  - gold
+  - gprof
+  - nlmconv 
+  - nm 
+  - objcopy 
+  - objdump 
+  - ranlib 
+  - readelf 
+  - size 
+  - strings 
+  - strip
+  - windmc 
+  - windres 
