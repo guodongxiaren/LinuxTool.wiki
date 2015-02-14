@@ -1,5 +1,4 @@
-GNU工具链
-##组成
+##GNU工具链
 - make
 - gcc
 - gdb
