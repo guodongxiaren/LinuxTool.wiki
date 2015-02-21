@@ -21,7 +21,7 @@
 
     id:3:initdefault  
 **使用了systemd启动服务的系统，该文件无效。**
-CentOS6中开始弱化init的作用，该配置文件只用来配置默认运行级别。而CentOS7中彻底用Systemd取消了init，该文件也就失效了。
+CentOS6中开始弱化init的作用，该配置文件只用来配置默认运行级别。而CentOS7中彻底用Systemd取消了init，该文件也就失效了。但是CentOS7中仍然可以使用`init 数字`的用法。也存在**rcX.d**系列目录。
 
 ------
 ##其他
