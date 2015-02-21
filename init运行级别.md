@@ -22,3 +22,8 @@
     id:3:initdefault  
 **使用了systemd启动服务的系统，该文件无效。**
 CentOS6中开始弱化init的作用，该配置文件只用来配置默认运行级别。而CentOS7中彻底用Systemd取消了init，该文件也就失效了。
+
+------
+##其他
+初始化系统有（System V）init、systemd、UpStart（Ubuntu）。  
+init用service管理服务，而systemd则用systemctl来管理。
