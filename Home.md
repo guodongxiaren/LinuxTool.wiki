@@ -18,3 +18,11 @@ md5早于sha1出现。md5更快，但sha1更有好。
 ###sha1sum
     sha1sum 文件名
 显示40个十六进制数字（160位）
+##格式化文件系统
+
+    mkfs [options] [-t <type>] [fs-options] <device> [<size>]
+
+比如格式化U盘(如已挂载，首先要卸载)
+
+    sudo mkfs -t ntfs /dev/sdb1
+ 
