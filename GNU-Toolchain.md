@@ -8,10 +8,10 @@
   - aclocal
   - autoconf
 - Binutils
-  - ld
-  - as
+  - **ld**
+  - **as**
   - addr2line 
-  - ar 
+  - **ar** 
   - c++filt
   - dlltool 
   - gold
@@ -19,9 +19,9 @@
   - nlmconv 
   - nm 
   - objcopy 
-  - objdump 
+  - **objdump** 
   - ranlib 
-  - readelf 
+  - **readelf **
   - size 
   - strings 
   - strip
@@ -39,3 +39,4 @@ gcc其实不是一个工具，它在编译过程中调用了很多工具：
 |ld|链接器
 
     gcc是广义上的编译器。cc1是狭义上的编译器，它将源码编译成汇编代码。
+>cc1不在环境变量$PATH中，它在gcc安装目录下。使用的时候，要写全路径
