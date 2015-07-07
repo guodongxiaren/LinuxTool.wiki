@@ -1,4 +1,4 @@
-##GNU工具链
+##GNU Toolchain
 - make
 - gcc
 - gdb
