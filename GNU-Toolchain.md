@@ -21,7 +21,7 @@
   - objcopy 
   - **objdump** 
   - ranlib 
-  - **readelf **
+  - **readelf**
   - size 
   - strings 
   - strip
