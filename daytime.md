@@ -1,15 +1,15 @@
 Linux中的时间服务。
-##安装
+## 安装
 daytime在xinetd中
-###Ubuntu
+### Ubuntu
 ```
 sudo apt-get install xinetd
 ```
-###CentOS
+### CentOS
 ```
 sudo yum install xinetd
 ```
-##开启daytime服务
+## 开启daytime服务
 - 进入xinetd目录：cd /etc/xinetd.d/
 - 编辑daytime文件（Ubuntu中：daytime； CentOS中：daytime-stream、daytime-dgram）。
   - 将文件里面disable后面的yes改为no
