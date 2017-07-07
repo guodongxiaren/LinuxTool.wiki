@@ -1,4 +1,4 @@
-##GNU Toolchain
+## GNU Toolchain
 - make
 - gcc
 - gdb
@@ -28,7 +28,7 @@
   - windmc 
   - windres 
 
-##gcc
+## gcc
 gcc其实不是一个工具，它在编译过程中调用了很多工具：
 
 |调用工具|说明
